@@ -2,7 +2,6 @@ package aoc2026
 
 import java.io.BufferedReader
 import java.io.File
-import kotlin.collections.groupBy
 import kotlin.math.abs
 import kotlin.text.forEach
 

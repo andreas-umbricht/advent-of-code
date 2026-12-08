@@ -81,7 +81,7 @@ class Light(val id: Int) {
     val neighbors = mutableSetOf<Light>()
 }
 
-fun solve2(input: List<String>): Point {
+private fun solve2(input: List<String>): Point {
     val lights = mutableMapOf<Int, Light>()
     fun getOrCreate(id: Int) = lights.getOrPut(id) { Light(id) }
 
@@ -140,7 +140,7 @@ fun solve2(input: List<String>): Point {
     )
 }
 
-fun findOrientedCoordinates(
+private fun findOrientedCoordinates(
     grid: Array<Array<Light>>,
     anchors: Map<Int, Point>,
     targetId: Int
@@ -187,4 +187,4 @@ fun findOrientedCoordinates(
     error("No valid grid orientation matched all anchor coordinates.")
 }
 
-data class Point(val x: Int, val y: Int)
+private data class Point(val x: Int, val y: Int)
